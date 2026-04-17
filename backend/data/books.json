@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "pride-prejudice",
+    "corpus_slug": "pride_and_prejudice",
+    "content_mode": "chapters",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Classic",
+    "year": 1813,
+    "description": "Full public-domain chapters (Project Gutenberg). After each chapter, a conversational tutor checks your grasp of plot and motive—hints if you miss, praise when you nail it.",
+    "avg_rating_hint": 4.9,
+    "cover_image_url": "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg",
+    "reading_note": "Full in-app text from Project Gutenberg. For licensed bestsellers, browse the catalog list—those open a borrow/buy link, then you return here for quizzes.",
+    "comprehension_passage": "",
+    "questions": []
+  },
+  {
+    "id": "sense-sensibility",
+    "corpus_slug": "sense_and_sensibility",
+    "content_mode": "chapters",
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "genre": "Classic",
+    "year": 1811,
+    "description": "The Dashwood sisters navigate love, loss, and London society—same sharp Austen eye on money and marriage, in full Gutenberg chapters.",
+    "avg_rating_hint": 4.85,
+    "cover_image_url": "https://www.gutenberg.org/cache/epub/161/pg161.cover.medium.jpg",
+    "reading_note": "Public-domain Austen from Project Gutenberg; chapter-end tutor uses server scripts (hand-tuned where available, sensible defaults elsewhere).",
+    "comprehension_passage": "",
+    "questions": []
+  },
+  {
+    "id": "emma",
+    "corpus_slug": "emma",
+    "content_mode": "chapters",
+    "title": "Emma",
+    "author": "Jane Austen",
+    "genre": "Classic",
+    "year": 1815,
+    "description": "Emma Woodhouse imagines herself a gifted matchmaker; misread signals and village politics unfold across long chapters you can actually read here.",
+    "avg_rating_hint": 4.88,
+    "cover_image_url": "https://www.gutenberg.org/cache/epub/158/pg158.cover.medium.jpg",
+    "reading_note": "Full text from Gutenberg; tutor follows each chapter with comprehension-style prompts.",
+    "comprehension_passage": "",
+    "questions": []
+  },
+  {
+    "id": "mansfield-park",
+    "corpus_slug": "mansfield_park",
+    "content_mode": "chapters",
+    "title": "Mansfield Park",
+    "author": "Jane Austen",
+    "genre": "Classic",
+    "year": 1814,
+    "description": "Fanny Price rises from dependence to moral center in a great house—austere, psychologically dense Regency fiction in legal full text.",
+    "avg_rating_hint": 4.65,
+    "cover_image_url": "https://www.gutenberg.org/cache/epub/141/pg141.cover.medium.jpg",
+    "reading_note": "Bundled from Project Gutenberg for study and comprehension practice.",
+    "comprehension_passage": "",
+    "questions": []
+  },
+  {
+    "id": "persuasion",
+    "corpus_slug": "persuasion",
+    "content_mode": "chapters",
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "genre": "Classic",
+    "year": 1818,
+    "description": "Anne Elliot’s quiet second chance at love—late Austen, economical and reflective, chapter by chapter.",
+    "avg_rating_hint": 4.82,
+    "cover_image_url": "https://www.gutenberg.org/cache/epub/105/pg105.cover.medium.jpg",
+    "reading_note": "Public-domain edition; use the chapter tutor after each segment to lock in themes.",
+    "comprehension_passage": "",
+    "questions": []
+  },
+  {
+    "id": "alice-wonderland",
+    "corpus_slug": "alice_in_wonderland",
+    "content_mode": "chapters",
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "genre": "Fantasy",
+    "year": 1865,
+    "description": "Beloved Victorian fantasy in full Gutenberg chapters. Chapter-end chat focuses on Carroll’s logic, wordplay, and Alice’s shifting scale.",
+    "avg_rating_hint": 4.8,
+    "cover_image_url": "https://www.gutenberg.org/cache/epub/11/pg11.cover.medium.jpg",
+    "reading_note": "Wonderland’s rule-bending world—full legal text here with an in-app companion.",
+    "comprehension_passage": "",
+    "questions": []
+  },
+  {
+    "id": "wizard-of-oz",
+    "corpus_slug": "wizard_of_oz",
+    "content_mode": "chapters",
+    "title": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "genre": "Fantasy",
+    "year": 1900,
+    "description": "American fairy-tale classic: Kansas grayness, cyclone flight, and the yellow brick road—long chapters with a tutor who asks story-forward questions.",
+    "avg_rating_hint": 4.7,
+    "cover_image_url": "https://www.gutenberg.org/cache/epub/55/pg55.cover.medium.jpg",
+    "reading_note": "Baum’s Oz is public domain; enjoy the real chapter text, then debrief with the in-app reading companion.",
+    "comprehension_passage": "",
+    "questions": []
+  },
+  {
+    "id": "harry-potter-philosophers-external",
+    "content_mode": "external",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J. K. Rowling",
+    "genre": "Fantasy",
+    "year": 1997,
+    "description": "Licensed elsewhere—open the catalog link to borrow, buy, or stream a legal edition, then come back for comprehension questions.",
+    "avg_rating_hint": 4.95,
+    "reading_note": "No full text in-app. Open Library lists editions with borrow/buy/subscription paths; choose what is legal where you live.",
+    "external_read_url": "https://openlibrary.org/isbn/9780747532743",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780747532743-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Who is the boy raised by reluctant relatives, and what kind of school invites him into the magical world?",
+        "reference_answer": "Harry Potter lives with the Dursleys but receives an invitation to Hogwarts School of Witchcraft and Wizardry and learns he is a wizard."
+      },
+      {
+        "question": "What role does Hagrid play when he first meets Harry, and how does that meeting change Harry’s path?",
+        "reference_answer": "Hagrid, Hogwarts gamekeeper, tells Harry he is a wizard and guides him into Diagon Alley and toward school—starting Harry’s journey into magic."
+      },
+      {
+        "question": "What powerful object do teachers protect in Harry’s first year, and who seeks it?",
+        "reference_answer": "They guard the Philosopher’s Stone; Voldemort’s servant tries to steal it for him using deception and traps."
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-chamber-external",
+    "content_mode": "external",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J. K. Rowling",
+    "genre": "Fantasy",
+    "year": 1998,
+    "description": "Second year at Hogwarts—secrets under the castle. Read via a licensed provider from the catalog link, then answer questions here.",
+    "avg_rating_hint": 4.92,
+    "reading_note": "Full text not hosted here. Follow Open Library to locate borrow/buy/subscription options.",
+    "external_read_url": "https://openlibrary.org/isbn/9780747538493",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780747538493-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What threat targeted students in Harry’s second year and how did rumors spread through the school?",
+        "reference_answer": "The Chamber of Secrets was opened again; attacks petrified students and fear spread via messages on walls blaming heirs of Slytherin."
+      },
+      {
+        "question": "How does Harry reach the underground chamber and what creature ties the mystery together?",
+        "reference_answer": "Harry goes deep below Hogwarts and confronts the basilisk linked to Salazar Slytherin’s legacy and the diary controlling Ginny."
+      },
+      {
+        "question": "Which character’s loyalty deepens toward Harry despite suspicion from others?",
+        "reference_answer": "Dobby’s loyalty matters and Dumbledore reaffirms Harry’s belonging at Hogwarts despite political pressure."
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-azkaban-external",
+    "content_mode": "external",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J. K. Rowling",
+    "genre": "Fantasy",
+    "year": 1999,
+    "description": "Dementors, time, and escaped convicts—read legally off-site, return for a short comprehension check.",
+    "avg_rating_hint": 4.93,
+    "reading_note": "Licensed text not stored in this app. Use the link to find a legitimate copy (library, retailer, or subscription).",
+    "external_read_url": "https://openlibrary.org/isbn/9780747542155",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780747542155-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Who is believed to have betrayed Harry’s parents, and what new truth about loyalty emerges?",
+        "reference_answer": "Sirius Black was wrongly blamed; Peter Pettigrew’s survival as a rat reveals the real traitor and reframes Sirius as Harry’s ally."
+      },
+      {
+        "question": "How do Harry and Hermione use time to change a tragic outcome for an innocent creature?",
+        "reference_answer": "They use the Time-Turner to rescue Buckbeak and help Sirius escape the dementors’ sentence."
+      },
+      {
+        "question": "What guards Hogwarts that especially affect Harry emotionally, and what does he learn to repel them?",
+        "reference_answer": "Dementors drain hope; Harry practices the Patronus Charm to shield himself and others from their kiss."
+      }
+    ]
+  },
+  {
+    "id": "game-of-thrones-external",
+    "content_mode": "external",
+    "title": "A Game of Thrones",
+    "author": "George R. R. Martin",
+    "genre": "Epic fantasy",
+    "year": 1996,
+    "description": "Westeros politicking and the coming of winter—buy, borrow, or subscribe through a licensed path from the catalog, then quiz here.",
+    "avg_rating_hint": 4.85,
+    "reading_note": "Not hosted here. Open Library aggregates editions—choose a retailer or library that serves your region.",
+    "external_read_url": "https://openlibrary.org/isbn/9780553103540",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780553103540-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What ominous supernatural threat looms beyond the Wall that rangers worry about?",
+        "reference_answer": "The Others/White Walkers threaten the living; the Night’s Watch holds a fragile line against a long winter."
+      },
+      {
+        "question": "Why does Ned Stark accept a role in King’s Landing, and what moral conflict follows him there?",
+        "reference_answer": "Robert Baratheon names him Hand; Ned’s honor clashes with court intrigue, lies, and the Lannisters’ ambitions."
+      },
+      {
+        "question": "What does Daenerys gain that changes her trajectory across the Narrow Sea?",
+        "reference_answer": "She emerges from exile with dragons—symbols of power that reshape her claim and agency."
+      }
+    ]
+  },
+  {
+    "id": "hunger-games-external",
+    "content_mode": "external",
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "genre": "Dystopian",
+    "year": 2008,
+    "description": "Panem’s televised arena—read the licensed edition via the link, then return for questions on theme and plot.",
+    "avg_rating_hint": 4.8,
+    "reading_note": "Copyrighted novel: use borrow/buy options from Open Library listings or your local library app.",
+    "external_read_url": "https://openlibrary.org/isbn/9780439023481",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780439023481-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What is the Hunger Games as a political tool for the Capitol?",
+        "reference_answer": "Districts send tributes into a lethal broadcast to punish rebellion and demonstrate total control."
+      },
+      {
+        "question": "How do Katniss’s skills and relationships change her survival odds in the arena?",
+        "reference_answer": "Hunting, distrust of the Capitol, and alliances (including Rue) shape her tactics and moral choices under cameras."
+      },
+      {
+        "question": "What symbolic act challenges the Capitol’s narrative of the Games’ ending?",
+        "reference_answer": "Katniss’s berries gesture defies the rule of a single victor and sparks hope in the districts."
+      }
+    ]
+  },
+  {
+    "id": "project-hail-mary-external",
+    "content_mode": "external",
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "genre": "Science fiction",
+    "year": 2021,
+    "description": "One scientist, one impossible mission—get a licensed copy via the catalog, read, then confirm understanding here.",
+    "avg_rating_hint": 4.75,
+    "reading_note": "Use the external link for purchase/library options; this site only hosts the quiz metadata.",
+    "external_read_url": "https://openlibrary.org/isbn/9780593135204",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780593135204-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What crisis on Earth drives the mission, and what must the crew do in deep space?",
+        "reference_answer": "A stellar threat risks all life; the mission seeks an astrophage-related solution beyond the solar system."
+      },
+      {
+        "question": "Why is the protagonist’s memory fragmented, and how does friendship change the odds?",
+        "reference_answer": "Ryland wakes with gaps in identity; cooperation with an unexpected alien partner becomes key to solving the science puzzle."
+      },
+      {
+        "question": "Name a major scientific gamble the plot turns on near the climax.",
+        "reference_answer": "Energy, propulsion, and microbiology trade-offs—often a high-cost maneuver to save Earth or preserve a bond—define the climax."
+      }
+    ]
+  },
+  {
+    "id": "where-the-crawdads-sing-external",
+    "content_mode": "external",
+    "title": "Where the Crawdads Sing",
+    "author": "Delia Owens",
+    "genre": "Literary fiction",
+    "year": 2018,
+    "description": "Marsh childhood, isolation, and a courtroom thread—read off-site, answer from memory here.",
+    "avg_rating_hint": 4.5,
+    "reading_note": "Licensed work: link out to borrow or buy; comprehension runs in this app only.",
+    "external_read_url": "https://openlibrary.org/isbn/9780735219090",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780735219090-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Kya’s upbringing in the marsh shape her worldview and survival skills?",
+        "reference_answer": "Abandoned by family, she learns nature, solitude, and self-reliance—her knowledge of the marsh becomes identity and shelter."
+      },
+      {
+        "question": "What ties the coming-of-age story to a later criminal investigation?",
+        "reference_answer": "A death in town leads to suspicion and trial; timelines interweave past relationships with present evidence and bias."
+      },
+      {
+        "question": "What themes about acceptance and outsider status run through Kya’s relationships?",
+        "reference_answer": "Prejudice and loneliness contrast with moments of tenderness; belonging remains fragile for someone labeled ‘marsh girl.’"
+      }
+    ]
+  },
+  {
+    "id": "the-midnight-library-external",
+    "content_mode": "external",
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "genre": "Contemporary fiction",
+    "year": 2020,
+    "description": "Infinite lives in one night—access the book legally via the link, then take the quiz.",
+    "avg_rating_hint": 4.55,
+    "reading_note": "External catalog only for reading; quiz references are spoiler-aware summaries for scoring.",
+    "external_read_url": "https://openlibrary.org/isbn/9780525559474",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What is the Midnight Library as a metaphor for regret and possibility?",
+        "reference_answer": "Between life and death Nora samples alternate lives she might have lived, testing ‘what if’ against meaning and acceptance."
+      },
+      {
+        "question": "What does Nora learn by trying other versions of her story?",
+        "reference_answer": "Grass-is-greener illusions fade; fulfillment depends less on circumstance than on connection, purpose, and self-compassion."
+      },
+      {
+        "question": "How does the narrative frame the choice to go on living?",
+        "reference_answer": "Small kindnesses and concrete reasons to stay—rather than fantasy fixes—tilt the balance toward hope."
+      }
+    ]
+  },
+  {
+    "id": "dune-frank-herbert-external",
+    "content_mode": "external",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Science fiction",
+    "year": 1965,
+    "description": "Desert power, prophecy, and politics on Arrakis—many editions exist; find a licensed one via the link.",
+    "avg_rating_hint": 4.78,
+    "reading_note": "Older work but current trade editions remain in copyright—use borrow/buy through the listing.",
+    "external_read_url": "https://openlibrary.org/isbn/9780441172719",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why is Arrakis strategically vital to noble houses and the Emperor?",
+        "reference_answer": "Spice melange enables space travel and extends life; control of Dune means wealth and military leverage."
+      },
+      {
+        "question": "How is Paul’s path shaped by Bene Gesserit plans and Fremen prophecy?",
+        "reference_answer": "Breeding programs and implanted myth prepare a messianic role; Paul must navigate destiny, jihad, and human cost."
+      },
+      {
+        "question": "What trials teach Paul desert survival among the Fremen?",
+        "reference_answer": "Water discipline, worm-riding lore, and leadership in a harsh ecology turn him from duke’s son to desert power."
+      }
+    ]
+  },
+  {
+    "id": "circe-madeline-miller-external",
+    "content_mode": "external",
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "genre": "Mythic fiction",
+    "year": 2018,
+    "description": "Greek myth retold through the witch of Aiaia—read a licensed edition, then return for questions.",
+    "avg_rating_hint": 4.65,
+    "reading_note": "Hosted text not provided; use catalog to obtain a legitimate copy.",
+    "external_read_url": "https://openlibrary.org/isbn/9780316424402",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780316424402-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How is Circe differentiated from other immortals in temperament and magic?",
+        "reference_answer": "She is underestimated, learns pharmaka, and cultivates empathy that sets her apart from cruel Olympians."
+      },
+      {
+        "question": "What exile on Aiaia allows her to grow, and who visits across the mythic timeline?",
+        "reference_answer": "Solitude becomes a forge; gods, mortals, and monsters pass through—her ties to Odysseus reshape her story."
+      },
+      {
+        "question": "What themes of agency and motherhood appear in her arc?",
+        "reference_answer": "She claims choice over divine expectations; maternal love becomes a pivotal, vulnerable form of power."
+      }
+    ]
+  },
+  {
+    "id": "atomic-habits-external",
+    "content_mode": "external",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Self-improvement",
+    "year": 2018,
+    "description": "Systems over goals—purchase or borrow from the catalog, then verify takeaways with the quiz.",
+    "avg_rating_hint": 4.7,
+    "reading_note": "Nonfiction: external link for the book; questions test paraphrase, not verbatim text.",
+    "external_read_url": "https://openlibrary.org/isbn/9780735211292",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What is the difference the book stresses between outcomes and identity-based habits?",
+        "reference_answer": "Tiny systems stack into identity—you design environment and cues so who you wish to become shapes daily actions."
+      },
+      {
+        "question": "What are two of the four ‘laws’ Clear uses to build or break habits?",
+        "reference_answer": "Make it obvious/attractive/easy/satisfying (and invert them to break bad habits)—cues, craving, response, reward."
+      },
+      {
+        "question": "Why does the author emphasize 1% improvements and habit tracking?",
+        "reference_answer": "Compounding marginal gains outperform sporadic motivation; measurement makes progress visible and reinforces the loop."
+      }
+    ]
+  },
+  {
+    "id": "lessons-in-chemistry-external",
+    "content_mode": "external",
+    "title": "Lessons in Chemistry",
+    "author": "Bonnie Garmus",
+    "genre": "Historical fiction",
+    "year": 2022,
+    "description": "A chemist fights 1960s sexism on TV and in the lab—read legally off-site, quiz here.",
+    "avg_rating_hint": 4.45,
+    "reading_note": "Licensed novel—Open Library lists editions with retailer and library hooks.",
+    "external_read_url": "https://openlibrary.org/isbn/9780385547345",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780385547345-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What barriers does Elizabeth face in professional science, and how does she respond creatively?",
+        "reference_answer": "Misogyny sidelines her lab work; she pivots to a cooking show to teach method, rigor, and independence on her own terms."
+      },
+      {
+        "question": "How does the dog Six-Thirty function in the story’s tone and themes?",
+        "reference_answer": "He grounds the household in loyalty and warmth, lightening hardship while Elizabeth protects her found family."
+      },
+      {
+        "question": "What does the narrative say about dignity under institutional bias?",
+        "reference_answer": "Integrity and precise thinking become resistance—Elizabeth refuses to shrink intellectually despite patronizing norms."
+      }
+    ]
+  },
+  {
+    "id": "the-hobbit-external",
+    "content_mode": "external",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "year": 1937,
+    "description": "Bilbo Baggins leaves the Shire on a dwarven quest toward the Lonely Mountain—find a licensed edition via the catalog link.",
+    "avg_rating_hint": 4.72,
+    "reading_note": "Copyrighted novel; Open Library routes you to borrow/buy options by region.",
+    "external_read_url": "https://openlibrary.org/isbn/9780547928227",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Who recruits Bilbo into an unexpected journey, and what role does Gandalf play?",
+        "reference_answer": "Thorin Oakenshield leads the dwarves; Gandalf proposes Bilbo as burglar and guides the party at key moments."
+      },
+      {
+        "question": "What creature does Bilbo encounter in the goblin tunnels who becomes important later?",
+        "reference_answer": "Gollum and the ring game of riddles introduce the One Ring before Bilbo escapes."
+      },
+      {
+        "question": "How does Bilbo’s concept of bravery evolve by the Battle of Five Armies?",
+        "reference_answer": "He moves from reluctance to moral courage—mediating disputes and risking himself when greed threatens war."
+      }
+    ]
+  },
+  {
+    "id": "the-fellowship-external",
+    "content_mode": "external",
+    "title": "The Fellowship of the Ring",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "year": 1954,
+    "description": "The Ring leaves the Shire—dark riders, Rivendell, Moria—read through a licensed provider, quiz here.",
+    "avg_rating_hint": 4.81,
+    "reading_note": "Licensed text not hosted in-app.",
+    "external_read_url": "https://openlibrary.org/isbn/9780547928210",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780547928210-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why must the Ring be destroyed rather than wielded against Sauron?",
+        "reference_answer": "It corrupts any bearer; dominating the enemy with it repeats Sauron’s claim to power."
+      },
+      {
+        "question": "What fracture forms the fellowship and where is it first severely tested?",
+        "reference_answer": "Nine companions vow at Rivendell; Moria’s balrog and Boromir’s temptation break their unity."
+      },
+      {
+        "question": "What burden does Frodo accept and who first shares the walking road with him?",
+        "reference_answer": "Frodo carries the Ring toward Mordor; Sam’s loyalty marks the moral center of the journey."
+      }
+    ]
+  },
+  {
+    "id": "1984-external",
+    "content_mode": "external",
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Dystopian",
+    "year": 1949,
+    "description": "Oceania, doublethink, and Room 101—borrow or buy legally, then answer theme-focused questions.",
+    "avg_rating_hint": 4.76,
+    "reading_note": "Licensed editions via Open Library listings.",
+    "external_read_url": "https://openlibrary.org/isbn/9780451524935",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What tools does the Party use to erase independent thought beyond surveillance?",
+        "reference_answer": "Newspeak, historical revision, and engineered hatred (Two Minutes Hate) colonize language and memory."
+      },
+      {
+        "question": "Why is Julia’s rebellion different in kind from Winston’s?",
+        "reference_answer": "Her private joy is bodily and personal; his seeks truth and meaning—both are ultimately vulnerable."
+      },
+      {
+        "question": "How does the novel portray the defeat of inner freedom at the end?",
+        "reference_answer": "Winston’s cultivated love for Big Brother shows ideology breaking even private resistance."
+      }
+    ]
+  },
+  {
+    "id": "animal-farm-external",
+    "content_mode": "external",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "genre": "Allegory",
+    "year": 1945,
+    "description": "Revolution on the farm turns into tyranny—a short political fable; read legally off-site.",
+    "avg_rating_hint": 4.65,
+    "reading_note": "Use catalog link for legitimate copies.",
+    "external_read_url": "https://openlibrary.org/isbn/9780452284241",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780452284241-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What slogan replaces the animals’ ideals as the pigs consolidate power?",
+        "reference_answer": "‘All animals are equal, but some animals are more equal than others.’"
+      },
+      {
+        "question": "Who symbolizes propaganda and rhetorical manipulation among the pigs?",
+        "reference_answer": "Squealer reshapes narrative to excuse privilege and purge dissent."
+      },
+      {
+        "question": "How does the final scene mirror the regime the animals overthrew?",
+        "reference_answer": "Pigs and humans become indistinguishable—exploitation resumes with a new face."
+      }
+    ]
+  },
+  {
+    "id": "brave-new-world-external",
+    "content_mode": "external",
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "genre": "Science fiction",
+    "year": 1932,
+    "description": "Fordian stability, soma, and conditioned happiness—compare to 1984 after a licensed read.",
+    "avg_rating_hint": 4.58,
+    "reading_note": "Copyright status varies by edition—Open Library lists options.",
+    "external_read_url": "https://openlibrary.org/isbn/9780060850524",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780060850524-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What social values does the World State prioritize over truth and suffering?",
+        "reference_answer": "Stability, consumption, and pleasure through conditioning and soma numb moral growth."
+      },
+      {
+        "question": "Why is John the Savage alien in both reservation and London?",
+        "reference_answer": "Shakespearean moral language doesn’t fit either sterile comfort or tribal limits—he belongs nowhere."
+      },
+      {
+        "question": "How does Mustapha Mond defend the dystopia to the Savage?",
+        "reference_answer": "He argues that art, religion, and passion are purchased with instability and pain humanity rejected."
+      }
+    ]
+  },
+  {
+    "id": "fahrenheit-451-external",
+    "content_mode": "external",
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "genre": "Science fiction",
+    "year": 1953,
+    "description": "Firemen burn books in a screen-soaked society—open a licensed edition, reflect on literacy.",
+    "avg_rating_hint": 4.62,
+    "reading_note": "Borrow/buy through catalog; quiz tests themes paraphrased.",
+    "external_read_url": "https://openlibrary.org/isbn/9781451673319",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9781451673319-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What gradually turns Montag toward forbidden texts?",
+        "reference_answer": "Clarisse’s questions, Mildred’s emptiness, and the old woman who dies with her books crack his obedience."
+      },
+      {
+        "question": "How does Faber define the ‘quality’ books preserve beyond facts?",
+        "reference_answer": "Texture, leisure to digest, and right to act on ideas—living depth beyond data."
+      },
+      {
+        "question": "What hope does Granger’s group place in memorized books after the war?",
+        "reference_answer": "Each person becomes a living repository until society is ready to rewrite and restore them."
+      }
+    ]
+  },
+  {
+    "id": "the-great-gatsby-external",
+    "content_mode": "external",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Literary fiction",
+    "year": 1925,
+    "description": "Green light, Jazz Age excess, and Jay Gatsby’s reinvention—read licensed, quiz on character and motif.",
+    "avg_rating_hint": 4.5,
+    "reading_note": "Licensed U.S. trade editions via Open Library.",
+    "external_read_url": "https://openlibrary.org/isbn/9780743273565",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What does the green light symbolize for Gatsby across the bay?",
+        "reference_answer": "An idealized Daisy and class ascent—dreams projected onto wealth and romance."
+      },
+      {
+        "question": "How does Nick position himself morally toward East Egg and West Egg?",
+        "reference_answer": "He critiques old-money cruelty yet admires Gatsby’s romantic audacity—ambivalent narrator."
+      },
+      {
+        "question": "Why does Fitzgerald pair Gatsby’s parties with his loneliness?",
+        "reference_answer": "Spectacle masks absence—guests exploit him while he waits for Daisy’s presence."
+      }
+    ]
+  },
+  {
+    "id": "to-kill-a-mockingbird-external",
+    "content_mode": "external",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Classic",
+    "year": 1960,
+    "description": "Scout’s Alabama childhood and Atticus’s trial—borrow a legal copy, answer on justice and empathy.",
+    "avg_rating_hint": 4.7,
+    "reading_note": "Copyrighted—use library or retailer listings.",
+    "external_read_url": "https://openlibrary.org/isbn/9780061120084",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What lesson about courage does Atticus model beyond physical bravery?",
+        "reference_answer": "Moral endurance—doing what is right when defeat is likely, especially in the Robinson trial."
+      },
+      {
+        "question": "How does Boo Radley function as the novel’s moral counterpoint?",
+        "reference_answer": "Gossip distorts him; his quiet protection of the children proves compassion over fear."
+      },
+      {
+        "question": "Why does Atticus forbid killing a mockingbird as extended metaphor?",
+        "reference_answer": "Harmless innocence deserves protection—linking Tom and others hurt by prejudice."
+      }
+    ]
+  },
+  {
+    "id": "the-catcher-in-the-rye-external",
+    "content_mode": "external",
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "genre": "Literary fiction",
+    "year": 1951,
+    "description": "Holden’s New York weekend of alienation—licensed read, open-field reflection questions.",
+    "avg_rating_hint": 4.35,
+    "reading_note": "Still in copyright—link out for the text.",
+    "external_read_url": "https://openlibrary.org/isbn/9780316769174",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780316769174-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What does Holden’s fantasy of being the ‘catcher’ reveal about his fears?",
+        "reference_answer": "He wants to shield children from adult corruption and loss of innocence."
+      },
+      {
+        "question": "How does Phoebe reframe Holden’s impulse to flee society?",
+        "reference_answer": "Her loyalty and simplicity call him back to connection and responsibility."
+      },
+      {
+        "question": "What patterns in Holden’s speech suggest depression and grief beyond anger?",
+        "reference_answer": "Preoccupation with death, Allie’s mitt, isolation, and inability to sustain authentic relationships."
+      }
+    ]
+  },
+  {
+    "id": "jane-eyre-external",
+    "content_mode": "external",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "genre": "Classic",
+    "year": 1847,
+    "description": "Gothic governess romance and moral autonomy—many editions; use Open Library to find yours.",
+    "avg_rating_hint": 4.6,
+    "reading_note": "Public domain in many regions; newer critical editions may be licensed.",
+    "external_read_url": "https://openlibrary.org/isbn/9780141441146",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780141441146-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Jane balance passion with conscience regarding Rochester?",
+        "reference_answer": "She refuses becoming his mistress—integrity costs her Rochester until truth frees moral union."
+      },
+      {
+        "question": "What role does Bertha Mason play thematically?",
+        "reference_answer": "Colonial Gothic secret—madness and locked rooms expose patriarchy and empire’s buried costs."
+      },
+      {
+        "question": "How does Jane’s bildungsroman arc change her economic and spiritual independence?",
+        "reference_answer": "Inheritance and chosen vocation let her partner Rochester without losing selfhood."
+      }
+    ]
+  },
+  {
+    "id": "wuthering-heights-external",
+    "content_mode": "external",
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "genre": "Gothic",
+    "year": 1847,
+    "description": "Heathcliff and Catherine on the Yorkshire moors—borrow an edition, trace revenge’s spiral.",
+    "avg_rating_hint": 4.48,
+    "reading_note": "Licensed trade editions linked for convenience.",
+    "external_read_url": "https://openlibrary.org/isbn/9780141439556",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does nested narration shape reliability and dread?",
+        "reference_answer": "Lockwood and Nelly filter events—partial witnesses dramatize gossip and haunting."
+      },
+      {
+        "question": "What fuels Heathcliff’s revenge beyond lost love?",
+        "reference_answer": "Class humiliation and racialized outsider status metastasize grief into cruelty."
+      },
+      {
+        "question": "Does the ending suggest reconciliation or repetition across generations?",
+        "reference_answer": "Young Cathy and Hareton hint at softer renewal—tempered hope after cycles of harm."
+      }
+    ]
+  },
+  {
+    "id": "crime-and-punishment-external",
+    "content_mode": "external",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Classic",
+    "year": 1866,
+    "description": "Raskolnikov’s Petersburg crime and conscience—philosophical novel; licensed read recommended.",
+    "avg_rating_hint": 4.65,
+    "reading_note": "Translations differ; choose a reputable edition via the link.",
+    "external_read_url": "https://openlibrary.org/isbn/9780486415871",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780486415871-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What theory justifies murder to Raskolnikov before the act?",
+        "reference_answer": "Extraordinary individuals may transgress ordinary morality to advance history—Napoleon fantasy."
+      },
+      {
+        "question": "How does Porfiry’s investigation differ from a simple police procedural?",
+        "reference_answer": "Psychological chess—he stages doubt to induce confession and moral breakdown."
+      },
+      {
+        "question": "What role does Sonya’s faith play in Raskolnikov’s ending?",
+        "reference_answer": "She models sacrificial love that opens a path to confession and Siberian regeneration."
+      }
+    ]
+  },
+  {
+    "id": "anna-karenina-external",
+    "content_mode": "external",
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "genre": "Literary fiction",
+    "year": 1878,
+    "description": "Parallel quests for meaning in aristocratic Russia—Tolstoy’s epic; obtain via catalog.",
+    "avg_rating_hint": 4.7,
+    "reading_note": "Many translations; link aggregates ISBNs.",
+    "external_read_url": "https://openlibrary.org/isbn/9780143035008",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780143035008-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How do Anna’s and Levin’s plots contrast city passion with rural labor?",
+        "reference_answer": "Anna’s social scandal vs. Levin’s spiritual seeking through work, family, and land."
+      },
+      {
+        "question": "What societal forces trap Anna beyond her affair with Vronsky?",
+        "reference_answer": "Hypocritical norms, custody, isolation, and image—double standards hasten despair."
+      },
+      {
+        "question": "What does Levin discover near the novel’s close about faith and everyday life?",
+        "reference_answer": "Uncertain revelation still grounds ethics—goodness begins in humble, patient love."
+      }
+    ]
+  },
+  {
+    "id": "monte-cristo-external",
+    "content_mode": "external",
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "genre": "Adventure",
+    "year": 1844,
+    "description": "Wrongful imprisonment and meticulous revenge—long adventure classic; link out to read.",
+    "avg_rating_hint": 4.68,
+    "reading_note": "Abridgments vary—choose a complete translation if you can.",
+    "external_read_url": "https://openlibrary.org/isbn/9780140449266",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780140449266-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What transforms Edmond Dantès into the Count?",
+        "reference_answer": "Betrayal, prison education with Abbé Faria, and stolen treasure fund patient revenge."
+      },
+      {
+        "question": "Does the novel ultimately endorse revenge as justice?",
+        "reference_answer": "It dramatizes costs—innocents caught, satisfaction hollow—Mercédès and Maximilian redirect mercy."
+      },
+      {
+        "question": "How does Haydée’s testimony function in the courtroom climax?",
+        "reference_answer": "She exposes Fernand’s crimes—truth from the colonized voice unseats aristocratic honor."
+      }
+    ]
+  },
+  {
+    "id": "frankenstein-external",
+    "content_mode": "external",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "genre": "Gothic",
+    "year": 1818,
+    "description": "Creator and creature pursue each other across ice and rhetoric—classic horror roots.",
+    "avg_rating_hint": 4.55,
+    "reading_note": "Many PD editions; listed ISBN is a common trade reprint.",
+    "external_read_url": "https://openlibrary.org/isbn/9780486280478",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780486280478-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What hubris drives Victor Frankenstein’s experiment?",
+        "reference_answer": "Usurping female creation and ignoring ethical limits—science without responsibility."
+      },
+      {
+        "question": "How does the creature educate himself morally despite rejection?",
+        "reference_answer": "Paradise Lost and the De Laceys teach language and longing for community."
+      },
+      {
+        "question": "Who does the novel frame as more monstrous by the end?",
+        "reference_answer": "Human cruelty mirrors creation—sympathy shifts between creator and created."
+      }
+    ]
+  },
+  {
+    "id": "dracula-external",
+    "content_mode": "external",
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "genre": "Horror",
+    "year": 1897,
+    "description": "Letters and journals hunt the Transylvanian count—Victorian vampire myth.",
+    "avg_rating_hint": 4.45,
+    "reading_note": "Obtain a licensed copy for best typography; quiz is spoiler-aware.",
+    "external_read_url": "https://openlibrary.org/isbn/9780486411095",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780486411095-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why does Stoker use epistolary collage instead of single narrator?",
+        "reference_answer": "Multiple testimonies mimic legal evidence and Victorian anxieties about belief and contagion."
+      },
+      {
+        "question": "What symbols define modern versus primitive in the vampire hunt?",
+        "reference_answer": "Blood, technology (phonograph, typewriter), gendered purity tropes—empire’s toolkit vs. feudal evil."
+      },
+      {
+        "question": "How is Mina both threatened and instrumental to defeating Dracula?",
+        "reference_answer": "Psychic link risks her soul yet maps the enemy—gendered sacrifice under male leadership."
+      }
+    ]
+  },
+  {
+    "id": "little-women-external",
+    "content_mode": "external",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "genre": "Classic",
+    "year": 1868,
+    "description": "The March sisters grow through Civil War scarcity and ambition—warm family saga.",
+    "avg_rating_hint": 4.52,
+    "reading_note": "Licensed illustrated editions common—see catalog.",
+    "external_read_url": "https://openlibrary.org/isbn/9780147514017",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780147514017-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How do Meg, Jo, Beth, and Amy embody different models of womanhood?",
+        "reference_answer": "Domestic duty, artistic ambition, gentle martyrdom, and social climbing—debated paths."
+      },
+      {
+        "question": "What tension exists between Jo’s independence and Laurie’s proposal?",
+        "reference_answer": "Romantic friendship vs. vocational identity—she refuses mismatched marriage."
+      },
+      {
+        "question": "How does Beth’s arc shape the family’s moral center?",
+        "reference_answer": "Illness and quiet goodness remind them of humility amid striving."
+      }
+    ]
+  },
+  {
+    "id": "the-handmaids-tale-external",
+    "content_mode": "external",
+    "title": "The Handmaid's Tale",
+    "author": "Margaret Atwood",
+    "genre": "Dystopian",
+    "year": 1985,
+    "description": "Gilead’s theocracy and Offred’s resistance—read licensed, reflect on bodily autonomy.",
+    "avg_rating_hint": 4.58,
+    "reading_note": "Copyrighted novel—external catalog only.",
+    "external_read_url": "https://openlibrary.org/isbn/9780385490818",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780385490818-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Gilead justify reproductive coercion through pseudo-scripture?",
+        "reference_answer": "Cherry-picked religion codes female bodies as state property under ‘salvation.’"
+      },
+      {
+        "question": "What small acts count as resistance for Offred?",
+        "reference_answer": "Memory, word games, alliances with Ofglen, risked intimacy—fragile networks."
+      },
+      {
+        "question": "How does the historical notes frame change the novel’s ending?",
+        "reference_answer": "Academic distance critiques future readers—survival isn’t neat closure but interpretation."
+      }
+    ]
+  },
+  {
+    "id": "station-eleven-external",
+    "content_mode": "external",
+    "title": "Station Eleven",
+    "author": "Emily St. John Mandel",
+    "genre": "Literary fiction",
+    "year": 2014,
+    "description": "Flu collapse and a traveling Shakespeare troupe—threads across time; licensed read.",
+    "avg_rating_hint": 4.55,
+    "reading_note": "Find edition via Open Library.",
+    "external_read_url": "https://openlibrary.org/isbn/9780804172443",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780804172443-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why does the Traveling Symphony preserve Shakespeare after collapse?",
+        "reference_answer": "Art models survival and meaning—‘survival is insufficient’ beyond bare life."
+      },
+      {
+        "question": "How do timelines interweave Arthur Leander’s life with post-pandemic Kirsten?",
+        "reference_answer": "Celebrity excess contrasts communal necessity—objects link stories across eras."
+      },
+      {
+        "question": "What threat does the Prophet pose to fragile communities?",
+        "reference_answer": "Ideological violence disguised as prophecy—children weaponized for control."
+      }
+    ]
+  },
+  {
+    "id": "ready-player-one-external",
+    "content_mode": "external",
+    "title": "Ready Player One",
+    "author": "Ernest Cline",
+    "genre": "Science fiction",
+    "year": 2011,
+    "description": "VR egg hunt dripping with 1980s pop culture—fast-paced SF adventure.",
+    "avg_rating_hint": 4.25,
+    "reading_note": "Licensed blockbuster—borrow/buy through listing.",
+    "external_read_url": "https://openlibrary.org/isbn/9780307887443",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780307887443-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What escape does the OASIS offer Wade and a depleted Earth?",
+        "reference_answer": "Education, identity, economic hope—and addictive avoidance of extracted reality."
+      },
+      {
+        "question": "How does Halliday’s contest critique corporate control of digital life?",
+        "reference_answer": "IOI monopolizes debt and surveillance—winning matters for net neutrality stakes."
+      },
+      {
+        "question": "What growth does Wade undergo beyond pop-culture trivia mastery?",
+        "reference_answer": "Learning real alliance, humility, and offline courage—heroes leave the basement."
+      }
+    ]
+  },
+  {
+    "id": "the-martian-external",
+    "content_mode": "external",
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "genre": "Science fiction",
+    "year": 2011,
+    "description": "Left on Mars, Watney sciences his way home—companion tone to Project Hail Mary.",
+    "avg_rating_hint": 4.72,
+    "reading_note": "Licensed edition via catalog.",
+    "external_read_url": "https://openlibrary.org/isbn/9780804139021",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780804139021-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What survival strategy anchors Watney’s optimism?",
+        "reference_answer": "Problem decomposition—solve one chemistry/ag engineering hurdle at a time with humor."
+      },
+      {
+        "question": "How does NASA’s bureaucracy both help and hinder rescue?",
+        "reference_answer": "Safety protocols clash with clock speed—individuals bend rules for human life."
+      },
+      {
+        "question": "Why does log-style narration shape reader tension?",
+        "reference_answer": "Engineering updates contrast looming mortality—competence masks vulnerability until crises spike."
+      }
+    ]
+  },
+  {
+    "id": "enders-game-external",
+    "content_mode": "external",
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "genre": "Science fiction",
+    "year": 1985,
+    "description": "Battle School shapes a child commander—military SF with ethical twists.",
+    "avg_rating_hint": 4.45,
+    "reading_note": "Obtain licensed copy; quiz avoids film-only beats.",
+    "external_read_url": "https://openlibrary.org/isbn/9780812550702",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780812550702-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why do Graff and teachers isolate Ender among peers?",
+        "reference_answer": "Pressure-forges command empathy under stress—manufactured loneliness as strategy."
+      },
+      {
+        "question": "How does the fantasy game foreshadow Ender’s moral crisis?",
+        "reference_answer": "Giant’s drink and hive imagery mirror violence he will unknowingly commit."
+      },
+      {
+        "question": "What revelation reframes the ‘final exam’?",
+        "reference_answer": "Simulated battles were real genocide—child soldier complicity hidden until too late."
+      }
+    ]
+  },
+  {
+    "id": "gone-girl-external",
+    "content_mode": "external",
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "genre": "Thriller",
+    "year": 2012,
+    "description": "Marriage as media spectacle and unreliable narrators—dark psychological thriller.",
+    "avg_rating_hint": 4.35,
+    "reading_note": "Spoilers in quiz—answer after reading.",
+    "external_read_url": "https://openlibrary.org/isbn/9780307588375",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780307588375-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Amy’s diary manipulate reader sympathies early?",
+        "reference_answer": "Perfect victim narrative hides calculation—genre expectations weaponized."
+      },
+      {
+        "question": "What satire targets cable news and small-town voyeurism?",
+        "reference_answer": "Trials by entertainment—Nick becomes character in Amy’s scripted drama."
+      },
+      {
+        "question": "Does the ending resolve Nick and Amy’s toxic bond?",
+        "reference_answer": "Twinned imprisonment continues—parenthood locks them in mutual control."
+      }
+    ]
+  },
+  {
+    "id": "the-silent-patient-external",
+    "content_mode": "external",
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "genre": "Thriller",
+    "year": 2019,
+    "description": "Therapist obsession with an artist who shot her husband—psychological twist.",
+    "avg_rating_hint": 4.25,
+    "reading_note": "Licensed thriller—external read only.",
+    "external_read_url": "https://openlibrary.org/isbn/9781250301697",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why is Alicia’s silence strategically powerful within the plot?",
+        "reference_answer": "It frustrates prosecution and magnetizes Theo’s projection—control through refusal."
+      },
+      {
+        "question": "How does Greek tragedy framing echo in the novel’s climax?",
+        "reference_answer": "Alcestis parallels expose sacrifice, voyeurism, and reversed guilt."
+      },
+      {
+        "question": "What role does Theo’s unreliability play for the twist?",
+        "reference_answer": "Therapist narration hides complicity—reader trusts profession until collapse."
+      }
+    ]
+  },
+  {
+    "id": "educated-external",
+    "content_mode": "external",
+    "title": "Educated",
+    "author": "Tara Westover",
+    "genre": "Memoir",
+    "year": 2018,
+    "description": "From Idaho survivalism to Cambridge—education as escape and fracture.",
+    "avg_rating_hint": 4.55,
+    "reading_note": "Nonfiction—quiz checks themes, not verbatim copying.",
+    "external_read_url": "https://openlibrary.org/isbn/9780399590504",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What does ‘education’ cost Tara in family loyalty?",
+        "reference_answer": "Self-authorship clashes with patriarchal absolutes—estrangement follows insight."
+      },
+      {
+        "question": "How do memory and testimony conflict in memoir’s truth claims?",
+        "reference_answer": "Siblings’ divergent stories show trauma’s fragmentation—honest uncertainty."
+      },
+      {
+        "question": "What enables her to persist despite psychological and physical danger?",
+        "reference_answer": "Literature as bridge, mentors, stubborn belief in minds worth cultivating."
+      }
+    ]
+  },
+  {
+    "id": "sapiens-external",
+    "content_mode": "external",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "History",
+    "year": 2014,
+    "description": "Big-history sweep of Homo sapiens—shared myths to empires; nonfiction quiz.",
+    "avg_rating_hint": 4.5,
+    "reading_note": "Conceptual checks only—respect publisher rights.",
+    "external_read_url": "https://openlibrary.org/isbn/9780062316110",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780062316110-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What are ‘imagined orders’ and why do they scale cooperation?",
+        "reference_answer": "Shared myths (money, nations, gods) let strangers coordinate beyond kin ties."
+      },
+      {
+        "question": "How does Harari frame agriculture’s paradox?",
+        "reference_answer": "More calories but worse nutrition and hierarchy—species ‘trap’ narrative."
+      },
+      {
+        "question": "What ethical questions arise from treating human history as scientific story?",
+        "reference_answer": "Determinism vs. agency—grand narratives simplify suffering and contingency."
+      }
+    ]
+  },
+  {
+    "id": "thinking-fast-and-slow-external",
+    "content_mode": "external",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "genre": "Nonfiction",
+    "year": 2011,
+    "description": "System 1 and System 2—judgment biases explained for a general reader.",
+    "avg_rating_hint": 4.45,
+    "reading_note": "Ideas summarized for comprehension—buy/borrow the book.",
+    "external_read_url": "https://openlibrary.org/isbn/9780374533557",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Kahneman distinguish System 1 from System 2?",
+        "reference_answer": "Automatic intuition vs. effortful analytic monitoring—lazy controller slips."
+      },
+      {
+        "question": "What is anchoring and why is it stubborn?",
+        "reference_answer": "First numbers skew estimates—even awareness rarely fully eliminates bias."
+      },
+      {
+        "question": "Why does prospect theory change how we model economic rationality?",
+        "reference_answer": "Loss aversion and reference points show decisions deviate from expected utility."
+      }
+    ]
+  },
+  {
+    "id": "seven-husbands-evelyn-hugo-external",
+    "content_mode": "external",
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "author": "Taylor Jenkins Reid",
+    "genre": "Historical fiction",
+    "year": 2017,
+    "description": "Hollywood legend tells her life to a young journalist—glamour, secrecy, love.",
+    "avg_rating_hint": 4.5,
+    "reading_note": "Contemporary bestseller—licensed paths via Open Library.",
+    "external_read_url": "https://openlibrary.org/isbn/9781501161933",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9781501161933-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why does Evelyn choose Monique as her biographer?",
+        "reference_answer": "Hidden kinship ties the reveal—storytelling as belated reckoning."
+      },
+      {
+        "question": "How does the novel treat bisexuality and closeted eras in Hollywood?",
+        "reference_answer": "Public marriages mask private truths—career survival demands performance."
+      },
+      {
+        "question": "What does Evelyn sacrifice repeatedly for stardom?",
+        "reference_answer": "Authentic love and safety—fame extracts ethical and emotional tolls."
+      }
+    ]
+  },
+  {
+    "id": "normal-people-external",
+    "content_mode": "external",
+    "title": "Normal People",
+    "author": "Sally Rooney",
+    "genre": "Literary fiction",
+    "year": 2018,
+    "description": "Connell and Marianne from school to university—class, intimacy, miscommunication.",
+    "avg_rating_hint": 4.35,
+    "reading_note": "Licensed literary fiction—link out to read.",
+    "external_read_url": "https://openlibrary.org/isbn/9781984822178",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9781984822178-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does social class inflect their school relationship differently at university?",
+        "reference_answer": "Connell’s insecurity and Marianne’s wealth invert visible power yet wounds persist."
+      },
+      {
+        "question": "Why does Rooney omit quotation marks—what tone results?",
+        "reference_answer": "Bleached, intimate inwardness—dialogue flows like continuous consciousness."
+      },
+      {
+        "question": "Does the ending resolve their bond or leave it cyclical?",
+        "reference_answer": "Ambiguous continuity—love persists without institutional guarantees."
+      }
+    ]
+  },
+  {
+    "id": "shadow-and-bone-external",
+    "content_mode": "external",
+    "title": "Shadow and Bone",
+    "author": "Leigh Bardugo",
+    "genre": "YA fantasy",
+    "year": 2012,
+    "description": "Grisha magic and the Fold—YA entry to the Grishaverse; borrow to read.",
+    "avg_rating_hint": 4.2,
+    "reading_note": "YA series starter—ISBN points to common US edition.",
+    "external_read_url": "https://openlibrary.org/isbn/9780805096899",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780805096899-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "What is the Shadow Fold and why is it strategically catastrophic?",
+        "reference_answer": "Unnatural darkness splitting Ravka—monsters and blockade cripple trade and morale."
+      },
+      {
+        "question": "How does Alina’s power disrupt Grisha hierarchy?",
+        "reference_answer": "Sun summoner rarity challenges Darkling centrality—prophecy and jealousy ignite."
+      },
+      {
+        "question": "What moral dilemmas surface when power requires manipulation?",
+        "reference_answer": "Ends-justify-means grooming tests Alina’s agency versus wartime necessity."
+      }
+    ]
+  },
+  {
+    "id": "the-road-external",
+    "content_mode": "external",
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "genre": "Literary fiction",
+    "year": 2006,
+    "description": "Father and son cross ash America—sparse prose, brutal tenderness.",
+    "avg_rating_hint": 4.35,
+    "reading_note": "Licensed Pulitzer winner—catalog link.",
+    "external_read_url": "https://openlibrary.org/isbn/9780307387899",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780307387899-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does ‘carrying the fire’ function as moral metaphor?",
+        "reference_answer": "Inherited humanity amid cannibal horror—ethical flame passed child to child."
+      },
+      {
+        "question": "Why is the boy’s compassion a risk as well as a hope?",
+        "reference_answer": "Trust can expose them; it also refuses dehumanization the landscape demands."
+      },
+      {
+        "question": "What ambiguity does the ending offer about renewal?",
+        "reference_answer": "Possible refuge with ‘good guys’—fragile continuation, not solved world."
+      }
+    ]
+  },
+  {
+    "id": "night-circus-external",
+    "content_mode": "external",
+    "title": "The Night Circus",
+    "author": "Erin Morgenstern",
+    "genre": "Fantasy",
+    "year": 2011,
+    "description": "Dueling magicians in a black-and-white circus—lush, magical realism romance.",
+    "avg_rating_hint": 4.4,
+    "reading_note": "Obtain licensed copy—cover may vary by ISBN.",
+    "external_read_url": "https://openlibrary.org/isbn/9780385534635",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780385534635-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does the circus’s temporal structure shape the love story?",
+        "reference_answer": "Nonlinear enchantment—Celia and Marco’s duel spans years behind tents."
+      },
+      {
+        "question": "What price does magic exact on participants and audiences?",
+        "reference_answer": "Binding rules, exhaustion, collateral lives—wonder masks sacrifice."
+      },
+      {
+        "question": "How are chess and staged competition metaphors for fate vs. agency?",
+        "reference_answer": "Pawns in older mages’ game—lovers rewrite rules into collaboration."
+      }
+    ]
+  },
+  {
+    "id": "becoming-external",
+    "content_mode": "external",
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "genre": "Memoir",
+    "year": 2018,
+    "description": "From Chicago’s South Side to the White House—memoir of race, work, and family.",
+    "avg_rating_hint": 4.6,
+    "reading_note": "Major memoir—quiz on public themes only.",
+    "external_read_url": "https://openlibrary.org/isbn/9781524763138",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9781524763138-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Obama narrate upward mobility alongside racial and gender barriers?",
+        "reference_answer": "Excellence meets structural limits—education and advocacy as response."
+      },
+      {
+        "question": "What tension appears between authenticity and political imagecraft?",
+        "reference_answer": "First Lady role constrains voice—memoir reclaims narrative on her terms."
+      },
+      {
+        "question": "How is family (Robinson and Obama) a throughline rather than backdrop?",
+        "reference_answer": "Caregivers, fathers, fertility choices—personal stakes anchor public arc."
+      }
+    ]
+  },
+  {
+    "id": "murder-on-the-orient-express-external",
+    "content_mode": "external",
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "genre": "Mystery",
+    "year": 1934,
+    "description": "Poirot and a snowbound train murder—classic whodunit structure.",
+    "avg_rating_hint": 4.5,
+    "reading_note": "Many editions; ISBN is a common reprint.",
+    "external_read_url": "https://openlibrary.org/isbn/9780062693662",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780062693662-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does isolation on the train intensify suspicion among passengers?",
+        "reference_answer": "Closed circle—snow stops help; suspects cannot scatter; interviews loop."
+      },
+      {
+        "question": "What past case links the victim to the Armstrong tragedy?",
+        "reference_answer": "Child kidnapping and suicide—collective motive for jury-style revenge."
+      },
+      {
+        "question": "How does Poirot resolve moral law vs. legal law in the ending?",
+        "reference_answer": "He presents two truths—letting authorities choose mercy over strict prosecution."
+      }
+    ]
+  },
+  {
+    "id": "the-name-of-the-wind-external",
+    "content_mode": "external",
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "genre": "Fantasy",
+    "year": 2007,
+    "description": "Kvothe’s legend—sympathy, music, and university magic in an oral frame tale.",
+    "avg_rating_hint": 4.65,
+    "reading_note": "Licensed epic fantasy—long read via catalog.",
+    "external_read_url": "https://openlibrary.org/isbn/9780756404741",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780756404741-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "Why does Kvothe narrate through Chronicler’s transcription?",
+        "reference_answer": "Myth correction—legend vs. accountable biography flips heroic romance."
+      },
+      {
+        "question": "What drives his obsession with the Chandrian?",
+        "reference_answer": "Trauma of troupe massacre—truth-seeking revenge dressed as curiosity."
+      },
+      {
+        "question": "How does sympathy differ from conventional spellcasting here?",
+        "reference_answer": "Binding energy gradients—scientific analogy makes magic procedural and costly."
+      }
+    ]
+  },
+  {
+    "id": "norwegian-wood-external",
+    "content_mode": "external",
+    "title": "Norwegian Wood",
+    "author": "Haruki Murakami",
+    "genre": "Literary fiction",
+    "year": 1987,
+    "description": "Tokyo student years, loss, and Beatles-haunted nostalgia—literary romance.",
+    "avg_rating_hint": 4.25,
+    "reading_note": "Translated fiction—edition via Open Library.",
+    "external_read_url": "https://openlibrary.org/isbn/9780375704024",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780375704024-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Toru navigate desire between Naoko and Midori?",
+        "reference_answer": "Grief ties him to Naoko’s fragility; Midori embodies forward life force."
+      },
+      {
+        "question": "What role does suicide’s shadow play across characters?",
+        "reference_answer": "Collective trauma of youth—love cannot always rescue mental illness."
+      },
+      {
+        "question": "Why is the Beatles song a structuring mood rather than ornament?",
+        "reference_answer": "Western nostalgia signals longing and transitional Japanese youth culture."
+      }
+    ]
+  },
+  {
+    "id": "life-of-pi-external",
+    "content_mode": "external",
+    "title": "Life of Pi",
+    "author": "Yann Martel",
+    "genre": "Literary fiction",
+    "year": 2001,
+    "description": "Pi, zoo animals, and a tiger at sea—story vs. faith vs. grim alternative.",
+    "avg_rating_hint": 4.4,
+    "reading_note": "Licensed Booker winner—borrow/buy.",
+    "external_read_url": "https://openlibrary.org/isbn/9780156027328",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780156027328-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Pi practice interfaith openness on the lifeboat?",
+        "reference_answer": "Rituals from Hinduism, Christianity, and Islam merge as survival psychology."
+      },
+      {
+        "question": "What does Richard Parker symbolize beyond literal tiger?",
+        "reference_answer": "Primal survival, guilt, compartmentalized self—beast mirrors boy’s drive."
+      },
+      {
+        "question": "How does the late ‘story without animals’ twist reframe truth?",
+        "reference_answer": "Narrative choice as meaning—faith as preferring the better story."
+      }
+    ]
+  },
+  {
+    "id": "the-hate-u-give-external",
+    "content_mode": "external",
+    "title": "The Hate U Give",
+    "author": "Angie Thomas",
+    "genre": "YA fiction",
+    "year": 2017,
+    "description": "Starr witnesses police violence—code-switching between Garden Heights and prep school.",
+    "avg_rating_hint": 4.55,
+    "reading_note": "YA contemporary—licensed.",
+    "external_read_url": "https://openlibrary.org/isbn/9780062498533",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780062498533-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Starr’s dual schooling sharpen the novel’s voice?",
+        "reference_answer": "Performing identity—survival languages clash when justice demands testimony."
+      },
+      {
+        "question": "What community tensions surface after Khalil’s shooting?",
+        "reference_answer": "Police narrative vs. eyewitness truth—media bias and gang stigma compound grief."
+      },
+      {
+        "question": "Why does activism become both empowerment and risk for Starr?",
+        "reference_answer": "Visibility threatens family safety yet breaks silence—ethical courage costly."
+      }
+    ]
+  },
+  {
+    "id": "gone-with-the-wind-external",
+    "content_mode": "external",
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "genre": "Historical fiction",
+    "year": 1936,
+    "description": "Scarlett and Rhett across Civil War and Reconstruction—epic, contested classic.",
+    "avg_rating_hint": 4.3,
+    "reading_note": "Historically influential; critique its depictions critically.",
+    "external_read_url": "https://openlibrary.org/isbn/9780446365383",
+    "external_link_label": "Borrow or buy — Open Library",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780446365383-L.jpg",
+    "comprehension_passage": "",
+    "questions": [
+      {
+        "question": "How does Scarlett subvert belle stereotypes to survive economically?",
+        "reference_answer": "Ruthless entrepreneurship—mills and scheming over genteel dependency."
+      },
+      {
+        "question": "What does the novel show about plantation romance vs. slavery’s reality?",
+        "reference_answer": "Nostalgic lens vs. Mammy’s and field hands’ labor—critical readers note evasions."
+      },
+      {
+        "question": "Why does Rhett’s final line punctuate Scarlett’s arc ambiguously?",
+        "reference_answer": "Love arrives after exhaustion—‘tomorrow’ may be wishful agency or delusion."
+      }
+    ]
+  }
+]

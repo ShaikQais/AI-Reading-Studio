@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+.venv/
+venv/
+node_modules/
+frontend/dist/
+backend/static/
+*.log
+_extracted_project_spec.txt

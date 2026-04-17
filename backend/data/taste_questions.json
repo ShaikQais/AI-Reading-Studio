@@ -1,0 +1,27 @@
+[
+  {
+    "id": "pace",
+    "prompt": "How do you like your fiction paced—slow and reflective, propulsive page-turners, or somewhere between?",
+    "placeholder": "e.g. I want chapters that move; long interior monologue loses me."
+  },
+  {
+    "id": "mood",
+    "prompt": "What overall mood do you reach for most often lately (comfort, unease, wonder, romance, grim stakes, humor)?",
+    "placeholder": "e.g. Cozy but not saccharine; I like wry humor with emotional depth."
+  },
+  {
+    "id": "themes",
+    "prompt": "Which themes or settings consistently pull you in (family, politics, nature, schools of magic, crime, identity, history, science…)?",
+    "placeholder": "e.g. Found family, moral ambiguity, science-as-problem-solving."
+  },
+  {
+    "id": "avoid",
+    "prompt": "What usually makes you bounce off a book—tropes, tone, violence level, bleak endings, love triangles, etc.?",
+    "placeholder": "e.g. Graphic torture; love triangles that stall the plot."
+  },
+  {
+    "id": "discovery",
+    "prompt": "When choosing your next read, what matters more: voice/style, plot surprises, ideas, or reputation of the author?",
+    "placeholder": "e.g. Voice first; I’ll follow a strong narrator anywhere."
+  }
+]

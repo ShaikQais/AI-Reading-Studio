@@ -1,0 +1,247 @@
+{
+  "_default": [
+    {
+      "id": "def_feel_after",
+      "prompt": "How did finishing this stretch of reading leave you feeling overall—energized, unsettled, comforted, restless?",
+      "placeholder": "No wrong answers—just your gut."
+    },
+    {
+      "id": "def_character_judge",
+      "prompt": "Which character did you judge most harshly or forgive most easily—and what does that say about what you value in a story?",
+      "placeholder": "Traits you reward vs. punish as a reader."
+    },
+    {
+      "id": "def_next_read",
+      "prompt": "Based on this experience, what kind of book do you want next—same vibe, opposite tone, or something totally different?",
+      "placeholder": "Helps tune what we suggest."
+    }
+  ],
+  "pride-prejudice": [
+    {
+      "id": "pnp_bennet_agency",
+      "prompt": "Mrs. Bennet’s marriage campaign—does it read as purely comic to you, understandable given her daughters’ stakes, or genuinely stressful?",
+      "placeholder": "Where your sympathy lands."
+    },
+    {
+      "id": "pnp_first_impressions",
+      "prompt": "Early impressions (Darcy’s pride, Elizabeth’s wit): who felt more unfairly judged by you as the story opened?",
+      "placeholder": "Who you sided with emotionally before the arcs deepen."
+    }
+  ],
+  "sense-sensibility": [
+    {
+      "id": "ss_balance",
+      "prompt": "Elinor’s restraint vs. Marianne’s openness—which felt healthier to you in practice, not just ‘right’ morally?",
+      "placeholder": "How you personally weight sense against sensibility."
+    },
+    {
+      "id": "ss_money_love",
+      "prompt": "Where this book draws the line between love and financial security—does it feel dated, honest, or both?",
+      "placeholder": "Your reaction to the marriage market."
+    }
+  ],
+  "emma": [
+    {
+      "id": "emma_matchmaker",
+      "prompt": "Emma’s matchmaking confidence—does it entertain you, worry you, or remind you of someone you know?",
+      "placeholder": "Whether you root for her self-deception or cringe."
+    },
+    {
+      "id": "emma_cruelty_kind",
+      "prompt": "The smaller social cruelties (jokes at others’ expense) versus moments of growth—what left a stronger residue for you?",
+      "placeholder": "Tone you remember from this read."
+    }
+  ],
+  "mansfield-park": [
+    {
+      "id": "mp_fanny",
+      "prompt": "Fanny’s quiet resistance in a noisy house—do you find her admirable, frustrating, or a bit of both?",
+      "placeholder": "How you feel about passive strength as a protagonist."
+    },
+    {
+      "id": "mp_theater",
+      "prompt": "The private theatricals subplot—what anxieties about reputation and performance rang true for you?",
+      "placeholder": "Modern parallels welcome."
+    }
+  ],
+  "persuasion": [
+    {
+      "id": "pers_regret",
+      "prompt": "Anne’s history with Wentworth—how do you personally read ‘second chances’ stories: hopeful, painful, or bittersweet?",
+      "placeholder": "Your emotional temperature on regret in fiction."
+    },
+    {
+      "id": "pers_value",
+      "prompt": "Persuasion (the social kind) versus self-trust—which side do you instinctively defend when they clash here?",
+      "placeholder": "What you prioritize: prudence or impulse."
+    }
+  ],
+  "alice-wonderland": [
+    {
+      "id": "alice_rules",
+      "prompt": "The nonsense rules of Wonderland—do they feel liberating, annoying, or like a clever satire of adult life?",
+      "placeholder": "How you react to absurdism."
+    },
+    {
+      "id": "alice_identity",
+      "prompt": "Alice shrinking and growing—did that read as pure fun or as something about identity and control?",
+      "placeholder": "Literal vs. metaphorical reading."
+    }
+  ],
+  "wizard-of-oz": [
+    {
+      "id": "oz_home",
+      "prompt": "Dorothy’s desire to go home versus the lure of Oz—what did you want for her emotionally by the end?",
+      "placeholder": "Comfort vs. adventure in your tastes."
+    },
+    {
+      "id": "oz_brains_heart",
+      "prompt": "The Scarecrow, Tin Woodman, Lion searching for brains, heart, courage—which search resonated with you most?",
+      "placeholder": "What you feel you ‘lack’ in stories about yourself."
+    }
+  ],
+  "harry-potter-philosophers-external": [
+    {
+      "id": "hp1_found_family",
+      "prompt": "Harry moving from privation into a found community at Hogwarts—what feeling did that transition stir for you?",
+      "placeholder": "Belonging, envy, relief, wariness…"
+    },
+    {
+      "id": "hp1_rules_world",
+      "prompt": "Rules vs. rule-breaking in Harry’s first year—which side do you instinctively cheer in fantasy?",
+      "placeholder": "Chaos vs. structure as reader."
+    }
+  ],
+  "harry-potter-chamber-external": [
+    {
+      "id": "hp2_legacy_sin",
+      "prompt": "Ideas of blood, legacy, and shame in this year’s mystery—what made you angry or uneasy in a useful way?",
+      "placeholder": "Themes you don’t want fiction to flinch from."
+    },
+    {
+      "id": "hp2_voice_fear",
+      "prompt": "Voices, possession, doubt—how much psychological horror is ‘enough’ for you before it stops being fun?",
+      "placeholder": "Your scare tolerance / taste."
+    }
+  ],
+  "harry-potter-azkaban-external": [
+    {
+      "id": "hp3_time_truth",
+      "prompt": "Time, truth, and who gets believed—what frustrated you most about justice in this plot?",
+      "placeholder": "Trust in institutions vs. individuals."
+    },
+    {
+      "id": "hp3_dementors",
+      "prompt": "Dementors as depression metaphor—did that land as powerful, heavy, or something else for you?",
+      "placeholder": "How dark you like allegory to go."
+    }
+  ],
+  "game-of-thrones-external": [
+    {
+      "id": "got_cynicism",
+      "prompt": "The mix of honor and brutality in Westeros—does the cynicism energize you or exhaust you as a reader?",
+      "placeholder": "Grimdark appetite."
+    },
+    {
+      "id": "got_power",
+      "prompt": "Which kind of power in this book fascinates you most—public legitimacy, hidden knowledge, or raw violence?",
+      "placeholder": "What pulls you in politically."
+    }
+  ],
+  "hunger-games-external": [
+    {
+      "id": "hg_spectacle",
+      "prompt": "The Games as spectacle—did you feel the satire of media and viewers, mostly tension, or both?",
+      "placeholder": "Meta vs. survival as reading focus."
+    },
+    {
+      "id": "hg_moral_line",
+      "prompt": "Where did your moral line sit for what Katniss should sacrifice to survive?",
+      "placeholder": "How you weigh survival vs. purity."
+    }
+  ],
+  "project-hail-mary-external": [
+    {
+      "id": "phm_science_hope",
+      "prompt": "Science-as-problem-solving under extreme stakes—does that kind of plot make you hopeful or anxious?",
+      "placeholder": "Techno-optimism vs. dread."
+    },
+    {
+      "id": "phm_friendship",
+      "prompt": "Unexpected alliance under isolation—what did that friendship arc give you emotionally?",
+      "placeholder": "Loneliness vs. connection in SF."
+    }
+  ],
+  "where-the-crawdads-sing-external": [
+    {
+      "id": "crawdad_outsider",
+      "prompt": "Outsider status, gossip, and the marsh—where did your sympathy pool or drain as you read?",
+      "placeholder": "Justice vs. mercy in your reactions."
+    },
+    {
+      "id": "crawdad_nature",
+      "prompt": "Nature writing woven with plot—did it deepen the story for you or slow you down?",
+      "placeholder": "Atmosphere vs. pace preference."
+    }
+  ],
+  "the-midnight-library-external": [
+    {
+      "id": "midnight_regret",
+      "prompt": "Alternate lives and regret—did this feel comforting, confronting, or both for where you are right now?",
+      "placeholder": "No pressure—just resonance."
+    },
+    {
+      "id": "midnight_meaning",
+      "prompt": "What definition of a ‘good enough’ life felt most convincing by the end?",
+      "placeholder": "Values the story tested for you."
+    }
+  ],
+  "dune-frank-herbert-external": [
+    {
+      "id": "dune_destiny",
+      "prompt": "Prophecy, destiny, and Paul’s path—do you find that kind of arc inspiring or suffocating?",
+      "placeholder": "Chosen-one fatigue vs. epic appetite."
+    },
+    {
+      "id": "dune_ecology",
+      "prompt": "Ecology and empire—did the world-building feel like the main character to you?",
+      "placeholder": "Idea-density vs. character closeness."
+    }
+  ],
+  "circe-madeline-miller-external": [
+    {
+      "id": "circe_agency",
+      "prompt": "Circe carving agency in a pantheon that dismisses her—what did you root for most in her defiance?",
+      "placeholder": "Feminist myth retelling—what you want more of."
+    },
+    {
+      "id": "circe_island",
+      "prompt": "Solitude on the island—freedom or loneliness in how you read it?",
+      "placeholder": "Introvert vs. epic scale."
+    }
+  ],
+  "atomic-habits-external": [
+    {
+      "id": "ah_identity",
+      "prompt": "Identity-based habits vs. willpower—did that frame feel motivating or preachy to you?",
+      "placeholder": "Self-help tone you respond to."
+    },
+    {
+      "id": "ah_change",
+      "prompt": "What kind of change are you actually trying to make right now—and did this book match that energy?",
+      "placeholder": "Practical vs. aspirational reading needs."
+    }
+  ],
+  "lessons-in-chemistry-external": [
+    {
+      "id": "lic_science_tv",
+      "prompt": "Science rigor entering a public, televised arena—did you enjoy the satire of attention, the romance of competence, or both?",
+      "placeholder": "Intellect vs. performance."
+    },
+    {
+      "id": "lic_bias",
+      "prompt": "Institutional bias vs. individual grit—which scenes stuck because they mirrored something you’ve seen?",
+      "placeholder": "Anger, recognition, hope."
+    }
+  ]
+}

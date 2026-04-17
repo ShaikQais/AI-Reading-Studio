@@ -1,0 +1,16 @@
+.git
+.gitignore
+**/__pycache__
+**/*.pyc
+backend/.venv
+venv
+.env
+*.db
+node_modules
+frontend/node_modules
+frontend/dist
+backend/static
+_extracted_project_spec.txt
+*.log
+DEPLOY.md
+.cursor
