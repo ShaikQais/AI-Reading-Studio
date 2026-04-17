@@ -1,0 +1,18 @@
+# Render Blueprint: https://docs.render.com/blueprint-spec
+# Connect this GitHub repo, then: New > Blueprint > select repo (file is at repo root).
+
+services:
+  - type: web
+    name: ai-reading-studio
+    runtime: docker
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      # JWT signing — generated on first deploy (replace in Dashboard if you rotate secrets)
+      - key: SECRET_KEY
+        generateValue: true
+      # Same-origin SPA + API: defaults are fine. For split deployments set explicit origins:
+      # - key: CORS_ORIGINS
+      #   value: https://your-service.onrender.com
